@@ -6,15 +6,15 @@ A simple Rust library for cross-platform clipboard access.
 
 Build the library:
 
-\`\`\`bash
-make
-\`\`\`
+`make`
+
 
 Install system-wide:
 
-\`\`\`bash
-sudo make install
-\`\`\`
+
+`sudo make install`
+
+
 
 ## Usage
 
@@ -22,7 +22,7 @@ Add this library to your Rust project as a dependency (if published) or link to 
 
 Example:
 
-\`\`\`rust
+```
 extern crate clipboard;
 
 use clipboard::ClipboardContext;
@@ -33,7 +33,7 @@ fn main() {
     ctx.set_contents("Hello, world!".to_string()).unwrap();
     println!("Clipboard content: {}", ctx.get_contents().unwrap());
 }
-\`\`\`
+```
 
 ## License
 
